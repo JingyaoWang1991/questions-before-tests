@@ -75,7 +75,7 @@ Run in order. Each script reads only `data/` and writes only `results/`.
 
 | Script | Purpose | Output |
 |---|---|---|
-| `01_main_analysis.py` | Paired comparison of the six strategies; apparent AUC, Brier, calibration | `main_performance.csv`, `paired_delta.csv` |
+| `01_main_analysis.py` | Paired comparison of the strategies; apparent AUC, Brier, calibration | `main_performance.csv`, `paired_delta.csv` |
 | `02_transport.py` | Leave-one-source-out transport with four updating levels | `transport.csv` |
 | `03_sensitivity.py` | Prespecified sensitivity analyses | `sensitivity.csv` |
 | `04_calibration_subgroups.py` | Subgroup discrimination by age, sex and education | `subgroup.csv` |
@@ -95,8 +95,6 @@ Run in order. Each script reads only `data/` and writes only `results/`.
 | `48_two_item_row.py` | Paired contribution of the two-item strategy (R→T), 1,000 bootstrap refits | `two_item_row.csv` |
 | `final_clinical_analysis.py` | External evaluation, fixed-capacity case yield, decile calibration | `clinical_*.csv` |
 | `transport_citl.py` | Calibration-in-the-large and slope under transport | `transport_ci.csv` |
-| `r3_statistics.py` | Assembles the reported statistics from the result files | `statistical_validation.json` |
-| `r3_validate.py` | Checks every table and figure against its source file | `figure_validation.json` |
 | `final_temporal_analysis.py` | Later-wave temporal evaluation | `temporal_replication.csv` |
 | `fig3_clinical_capacity.py` | Figure 3: capacity coverage and external calibration | `fig3_clinical_capacity.{png,pdf}` |
 
