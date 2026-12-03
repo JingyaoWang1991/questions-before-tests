@@ -1,0 +1,17 @@
+{
+  "width_mm": 170,
+  "height_mm": 138,
+  "panels": {
+    "a-c": "share of future ADL cases covered at 10%/20% capacity (LOSO)",
+    "d-f": "decile calibration of Q (LOSO)"
+  },
+  "source": [
+    "clinical_capacity.csv",
+    "clinical_paired_capacity.csv",
+    "clinical_deciles.csv",
+    "clinical_performance.csv"
+  ],
+  "protocol": "LOSO",
+  "x_metric_row1": "share_cases",
+  "interval": "conditional fixed-prediction bootstrap"
+}

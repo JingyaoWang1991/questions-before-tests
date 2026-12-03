@@ -1,0 +1,10 @@
+{
+  "n_full": 9,
+  "n_ci": 9,
+  "n_split_scores": 720,
+  "n_pair_differences": 540,
+  "original_none_auc_brier_risk_unchanged": true,
+  "max_auc_invariance_error": 0.0,
+  "max_offset_fit_error": 3.144706717250756e-14,
+  "all_splits_disjoint": true
+}

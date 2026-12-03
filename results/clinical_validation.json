@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "n_performance_rows": 54,
+  "n_capacity_rows": 108,
+  "n_loso_models": 27,
+  "n_oof_models": 135,
+  "n_folds": 30,
+  "folds_disjoint_and_exhaustive": true,
+  "max_parameter_replay_error": 4.440892098500626e-16,
+  "bootstrap_repetitions": 500,
+  "capacity_fraction_rounding": "ceil",
+  "all_capacity_accounting_checks_passed": true,
+  "participant_level_predictions_exported": false,
+  "existing_Q_E3_external_auc_brier_risks_reproduced": true,
+  "aggregate_accounting_independently_rechecked": true
+}

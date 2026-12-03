@@ -3,13 +3,14 @@
 Code and derived result tables for a study of how much assessment is needed to predict
 two-year difficulty with basic activities of daily living in independent older adults.
 
-Six information strategies are compared by refitting every pair of models on identical
+Seven information strategies are compared by refitting every pair of models on identical
 participants in three population cohorts — CHARLS (China), ELSA (England) and HRS (USA):
 
 | Code | Information |
 |---|---|
 | R | Background: age, sex, education, hypertension, diabetes, heart disease, stroke |
-| Q | R plus self-rated health, difficulty climbing a flight of stairs, depressive symptoms |
+| T | R plus self-rated health and difficulty climbing a flight of stairs (two items, no measurement) |
+| Q | T plus depressive symptoms |
 | E1 | Q plus grip strength |
 | E2 | Q plus word recall |
 | E3 | Q plus both tests |
@@ -91,6 +92,13 @@ Run in order. Each script reads only `data/` and writes only `results/`.
 | `15_weighted_sensitivity.py` | Survey-weighted sensitivity, cluster bootstrap for CHARLS | `weighted_sensitivity.csv` |
 | `16_concentration.py` | Where new cases fall in the predicted-risk distribution | `concentration.csv` |
 | `17_calibration_and_updating.py` | Calibration under transport; paired local updating | `transport_q.csv`, `transport_q_ci.csv`, `local_updates.csv` |
+| `48_two_item_row.py` | Paired contribution of the two-item strategy (R→T), 1,000 bootstrap refits | `two_item_row.csv` |
+| `final_clinical_analysis.py` | External evaluation, fixed-capacity case yield, decile calibration | `clinical_*.csv` |
+| `transport_citl.py` | Calibration-in-the-large and slope under transport | `transport_ci.csv` |
+| `r3_statistics.py` | Assembles the reported statistics from the result files | `statistical_validation.json` |
+| `r3_validate.py` | Checks every table and figure against its source file | `figure_validation.json` |
+| `final_temporal_analysis.py` | Later-wave temporal evaluation | `temporal_replication.csv` |
+| `fig3_clinical_capacity.py` | Figure 3: capacity coverage and external calibration | `fig3_clinical_capacity.{png,pdf}` |
 
 Figures: `fig1_flow.py`, `fig2_increment.py`, `fig3_and_supp.py` (Figure 3 and
 supplementary S2, S6, S8), `figS_panels.py`, `figS5_layers.py`, `figS7_bounds.py`.

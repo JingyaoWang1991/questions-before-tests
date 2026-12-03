@@ -1,0 +1,7 @@
+source,population,n,events,deaths,full_cohort_n,required_predictors
+CHARLS,Q_complete,4573,748,150,4934,age;male;educ;htn;dia;hrt;str;shlt;cesd_z;climb
+ELSA,Q_complete,4507,475,153,5074,age;male;educ;htn;dia;hrt;str;shlt;cesd_z;climb
+HRS,Q_complete,8905,859,401,10119,age;male;educ;htn;dia;hrt;str;shlt;cesd_z;climb
+CHARLS,E3_complete,3473,516,103,4934,age;male;educ;htn;dia;hrt;str;shlt;cesd_z;climb;grip;memory
+ELSA,E3_complete,3927,401,112,5074,age;male;educ;htn;dia;hrt;str;shlt;cesd_z;climb;grip;memory
+HRS,E3_complete,3983,371,166,10119,age;male;educ;htn;dia;hrt;str;shlt;cesd_z;climb;grip;memory
