@@ -1,0 +1,22 @@
+{
+  "bootstrap": 1000,
+  "seed": 2026110801,
+  "excluded_from_three_state": [
+    "ELSA"
+  ],
+  "reason": "Available ELSA death ascertainment stops in 2012, before end of 2012-2014 target window",
+  "inputs": [
+    {
+      "file": "cohort2_CHARLS.parquet",
+      "sha256": "83d0a29944d27d89099c4cd22d0b2cec55142815d44b0f875621cdc34f974e16"
+    },
+    {
+      "file": "cohort2_ELSA.parquet",
+      "sha256": "60528f006c4c771b95c68746946b9048e593ec67bca5ddcab78e7705d3250a05"
+    },
+    {
+      "file": "cohort2_HRS.parquet",
+      "sha256": "670f938c12bfe490f9dcca57b9ffada0d8e44f9303e749a6d1d5a4669ebfb8d6"
+    }
+  ]
+}

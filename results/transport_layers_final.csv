@@ -1,0 +1,29 @@
+layer,layer_short,test,strategy,outcome,auc,cal_slope,cal_in_large,auc_loss
+"same survey, other wave (three-state; China and USA)",L1  other wave,CHARLS,R,three_state,0.615747559406096,0.8814563565571769,0.1115054461724582,0.0028114723577112866
+"same survey, other wave (three-state; China and USA)",L1  other wave,CHARLS,Q,three_state,0.6909088850258568,1.061169065322522,0.0084593289572671,0.007162748708721689
+"same survey, other wave (three-state; China and USA)",L1  other wave,CHARLS,E3,three_state,0.6840243295077957,0.971029871095046,0.1020945127486037,0.009895372819112014
+"same survey, other wave (three-state; China and USA)",L1  other wave,HRS,R,three_state,0.6635388418032947,0.876951489273107,-0.1371597173553716,0.0006799274197516469
+"same survey, other wave (three-state; China and USA)",L1  other wave,HRS,Q,three_state,0.7376333706530456,0.966346995388534,-0.0716361963978683,0.0068025153568352925
+"same survey, other wave (three-state; China and USA)",L1  other wave,HRS,E3,three_state,0.7614455598046637,0.989182061306118,-0.1749123578383218,0.014332464632243691
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7614474656595754,0.9329770428368588,-0.1654748290293656,0.015950578192022502
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7447697921041581,0.9521251504167432,0.1375458421276318,0.008983882822343414
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7561786872131699,1.0013146368597672,-0.1395207291230633,0.005590611287762726
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7636596503370244,0.9927828964149872,0.5680876504616507,0.009226799470390179
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7377770186600623,0.9174531542372087,0.0536271970026789,0.006962829326615294
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7561820553161751,0.8915051792966345,-0.2104715028027422,0.017994013206821036
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7792054966411115,1.0730077151324446,-0.4438811842392726,0.014148648028279087
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7813584266736129,1.0306044744721423,0.294301898630465,0.007436832508465718
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.798559522378491,1.1814270915163665,-0.02892865957608,0.014228472973514483
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7941837409120952,1.0396078017372183,-0.0802692886657715,0.011291613037882064
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.780192256084554,1.0827214439484,-0.1265852129433453,0.004844247799789536
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.7775098241017964,1.0599672466631898,0.1516438685272549,0.005347118263473005
+SHARE country transport (survivor-only binary),"L2  other country, same instrument",SHARE,Q,survivor_only_binary,0.8226227113869908,1.1487553480888453,-0.1735075626020306,0.01609723019143494
+cross-survey transport (three-state),"L3  other country, other survey",CHARLS,R,three_state,0.6329885974344691,0.9389674068764956,0.63389923627829,0.004802636706245922
+cross-survey transport (three-state),"L3  other country, other survey",CHARLS,Q,three_state,0.6826703016322393,0.8548709981557563,0.6038776404562367,0.00830240117437353
+cross-survey transport (three-state),"L3  other country, other survey",CHARLS,E3,three_state,0.6883823170875573,0.9309644689927642,0.4303407689052955,0.009251467415382852
+cross-survey transport (three-state),"L3  other country, other survey",ELSA,R,three_state,0.6539570941023614,0.780035464517775,-0.0464054433014229,0.01858780982412145
+cross-survey transport (three-state),"L3  other country, other survey",ELSA,Q,three_state,0.7281996658312447,0.8916528198174565,0.0446166755961199,0.019131161236424443
+cross-survey transport (three-state),"L3  other country, other survey",ELSA,E3,three_state,0.7172313119639925,0.8217903148061035,0.1212960081777246,0.02145586119782783
+cross-survey transport (three-state),"L3  other country, other survey",HRS,R,three_state,0.6798302182271905,1.0543863812117371,-0.3300753318559963,0.0017371633913666473
+cross-survey transport (three-state),"L3  other country, other survey",HRS,Q,three_state,0.7446590573353393,1.1024023439587485,-0.4087661823252185,0.004542854141653896
+cross-survey transport (three-state),"L3  other country, other survey",HRS,E3,three_state,0.7502619301340545,1.15617737926796,-0.3900599055309731,0.006204983090208449

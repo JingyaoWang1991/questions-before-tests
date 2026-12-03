@@ -1,0 +1,4 @@
+setting,test,strategy,n_train,n_test,events,auc,brier,cal_slope,cal_in_large,p_pred,p_obs,outcome,brier_definition,note
+"same survey, other wave",ELSA,R,4460,4732,465,0.6966532352563182,0.0841365885996218,1.04842226231985,-0.15404620526049206,0.11199748185323462,0.09826711749788673,survivor_only_binary,ADL_binary_component,Overlapping participants; not independent validation
+"same survey, other wave",ELSA,Q,4354,4577,449,0.7692986460005871,0.08004551040712106,1.0422562405389515,-0.11693127846361777,0.10780978395874155,0.09809919161022504,survivor_only_binary,ADL_binary_component,Overlapping participants; not independent validation
+"same survey, other wave",ELSA,E3,3815,3972,382,0.7704399947498141,0.07816251586405329,1.0992810628442518,-0.11922617726073735,0.10600030208840289,0.09617321248741188,survivor_only_binary,ADL_binary_component,Overlapping participants; not independent validation

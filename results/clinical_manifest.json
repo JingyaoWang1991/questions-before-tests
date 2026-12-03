@@ -1,0 +1,101 @@
+{
+  "definitions_sha256": "474c105831d8a86c12aea6fffad781ed87576827c0b7517465abe9efcc4847a8",
+  "script_sha256": "1b51350cacfaddfb91ea09055dd1aec397f39b1478aa294950c8b0b2a83de083",
+  "inputs": [
+    {
+      "path": "data/cohort_CHARLS.parquet",
+      "sha256": "7fef34a5c3a6733ed755a9d9e09526af5c6050c2034c030cf8631d800e582b4c",
+      "bytes": 98271
+    },
+    {
+      "path": "data/cohort_ELSA.parquet",
+      "sha256": "ca702c8e7a83b6f9c81e814f7d4676e94667d74826a8841f20987f937bad28a0",
+      "bytes": 120277
+    },
+    {
+      "path": "data/cohort_HRS.parquet",
+      "sha256": "8866e9c7335769820d236b7c6ba14721270a5aaee0948d3212ed7cc842533828",
+      "bytes": 195142
+    }
+  ],
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "23.0.1"
+  },
+  "outputs": [
+    {
+      "file": "clinical_capacity.csv",
+      "sha256": "2596eb1ee201b29ea37c86901c49e8f9c7b60df7603977eb25a52fceed0ca239",
+      "bytes": 48892
+    },
+    {
+      "file": "clinical_deciles.csv",
+      "sha256": "84d85f1d8e99b820f05c975a6b1760c5b83d36e2ad6e612e49ac33791edeabcd",
+      "bytes": 38245
+    },
+    {
+      "file": "clinical_figure_manifest.json",
+      "sha256": "8f04ac3ebf9e5db12e9bf620cb8a8dbe0e6dc2bb6a38da36003814d32997b5a4",
+      "bytes": 1296
+    },
+    {
+      "file": "clinical_folds.csv",
+      "sha256": "217308ae423c2b27346633026ea6b02c0eca6b7d48d8ba9057289e56d1f4f56e",
+      "bytes": 5188
+    },
+    {
+      "file": "clinical_key_results.json",
+      "sha256": "139b18c1570f15786ebe9649454504b97d0a92aaaf8cb4cf81157f03ef7c4485",
+      "bytes": 174254
+    },
+    {
+      "file": "clinical_loso_coefficients.csv",
+      "sha256": "a55fabc6f141c325e520156ca891703b64b946e4084fc82313499dc4d070c0aa",
+      "bytes": 59866
+    },
+    {
+      "file": "clinical_loso_parameters.json",
+      "sha256": "ebc404e8c809c767e148fb6587725ad6140481564cb94701be43499b70568015",
+      "bytes": 70426
+    },
+    {
+      "file": "clinical_loso_scaling.csv",
+      "sha256": "0e0f574cf4a62e8d01be2c5b29460ca34f08cb76a6be4ea39d133cc8fce0a61f",
+      "bytes": 4712
+    },
+    {
+      "file": "clinical_oof_parameters.json",
+      "sha256": "ff4a81df9bc6de3b310c203d274b0c0470e42182efb199f1dbca443260e92b4c",
+      "bytes": 346467
+    },
+    {
+      "file": "clinical_paired_capacity.csv",
+      "sha256": "a7c140b1a6ca5a9b4130893a7a66017d5b33ff7b4787794c162207808d4f279f",
+      "bytes": 59529
+    },
+    {
+      "file": "clinical_paired_performance.csv",
+      "sha256": "c78b75c6801dad7b9dbcfd89f95a52310e55fff57cac7bd44f170d06ca57d2f8",
+      "bytes": 28155
+    },
+    {
+      "file": "clinical_performance.csv",
+      "sha256": "b2d1f2bd92ef965a6e38ba376d34eff871c89c15312a316a965a894259731832",
+      "bytes": 28108
+    },
+    {
+      "file": "clinical_populations.csv",
+      "sha256": "77d2cc252f6469f45890265d08cbe61f8f15a78f656dcf68e1810be3a2ff7405",
+      "bytes": 610
+    },
+    {
+      "file": "clinical_validation.json",
+      "sha256": "54fda2cf5d2f96e29943caa1df3c081400b2ec62aecae8695cfff1f8d048b057",
+      "bytes": 539
+    }
+  ]
+}
